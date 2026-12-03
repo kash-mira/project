@@ -1,0 +1,20 @@
+{
+  "name": "revision-ready-ai",
+  "version": "3.0.0-alpha.2",
+  "description": "Revision Ready AI v3.0 alpha (Phase 1): turn a study PDF into a revision check with a learning-gap report.",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22.13.0"
+  },
+  "scripts": {
+    "start": "node src/server/start.js",
+    "test": "node --test \"tests/*.test.js\"",
+    "audit": "node scripts/audit-questions.mjs",
+    "make-sample": "node scripts/make-sample-pdf.mjs"
+  },
+  "dependencies": {
+    "pdfjs-dist": "6.5.438",
+    "word-list": "^4.1.0"
+  }
+}

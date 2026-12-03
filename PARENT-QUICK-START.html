@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Revision Ready AI: Parent quick start</title>
+<style>
+  @page { size: A4; margin: 11mm 13mm; }
+  * { box-sizing: border-box; }
+  body { font: 10.5pt/1.38 "Segoe UI", system-ui, Arial, sans-serif; color: #182033; margin: 0 auto; max-width: 190mm; padding: 12px; }
+  h1 { font-size: 19pt; margin: 0 0 2px; letter-spacing: -0.01em; }
+  .sub { color: #535d72; margin: 0 0 8px; }
+  .grid { display: grid; grid-template-columns: 1fr 1fr; gap: 7px 14px; }
+  .step { border: 1px solid #d5dae5; border-radius: 8px; padding: 6px 9px; break-inside: avoid; }
+  .step h2 { font-size: 11pt; margin: 0 0 2px; color: #2440b8; }
+  .step p { margin: 0 0 2px; }
+  .num { display: inline-block; width: 1.5em; height: 1.5em; line-height: 1.5em; text-align: center; border-radius: 50%; background: #2f4fd6; color: #fff; font-size: 9.5pt; margin-right: 5px; }
+  .wide { grid-column: 1 / -1; }
+  .box { border-left: 4px solid #2f4fd6; background: #eef1f7; padding: 6px 10px; border-radius: 0 8px 8px 0; }
+  .box h2 { color: #182033; }
+  ul { margin: 2px 0 0; padding-left: 16px; }
+  li { margin: 0 0 1px; }
+  code { background: #eef1f7; padding: 0 3px; border-radius: 3px; font-size: 9.5pt; }
+  .foot { margin-top: 7px; color: #535d72; font-size: 9pt; }
+  .print { margin: 0 0 8px; }
+  @media print { .print { display: none; } body { padding: 0; } }
+</style>
+</head>
+<body>
+<p class="print"><button onclick="window.print()">Print this page</button></p>
+<h1>Revision Ready AI version 3: parent quick start</h1>
+<p class="sub">Turn your child's study notes into a short quiz and see what to revise next. Everything stays on this computer.</p>
+
+<div class="grid">
+  <div class="step">
+    <h2><span class="num">1</span>Start</h2>
+    <p>Double-click <code>Start-Revision-Ready.cmd</code>. Your web browser opens the app.</p>
+    <p>First time only: it installs a small reader and needs <b>Node.js</b> (free, from nodejs.org) and the internet once.</p>
+    <p><b>Stop:</b> close the black window, or double-click <code>Stop-Revision-Ready.cmd</code>. Saved progress is kept.</p>
+  </div>
+  <div class="step">
+    <h2><span class="num">2</span>Upload the notes</h2>
+    <p>Press <b>Choose a PDF</b>. It can be a typed PDF or photos saved as a PDF (up to 20 photographed pages).</p>
+    <p>Want to look around first? Try the two sample buttons.</p>
+  </div>
+  <div class="step">
+    <h2><span class="num">3</span>Check the text (photos)</h2>
+    <p>Photos are read by a machine, so it makes mistakes. Open <b>Show page photo</b>, compare, and fix lines starting with <code>??</code>. Then press <b>I checked it: all correct</b>.</p>
+    <p>No questions are made from lines still marked <code>??</code>.</p>
+  </div>
+  <div class="step">
+    <h2><span class="num">4</span>Set up the quiz</h2>
+    <p>Choose how many questions, how much help your child gets, and <b>Mixed</b> or <b>Missing words only</b>. Press <b>Create the quiz</b>.</p>
+  </div>
+  <div class="step">
+    <h2><span class="num">5</span>Check the quiz</h2>
+    <p>You see every question and answer; your child does not. <b>Remove</b> an unsuitable question or <b>Replace</b> it with another from the same notes. Add <b>Also accept</b> answers if you like.</p>
+  </div>
+  <div class="step">
+    <h2><span class="num">6</span>Hand over the device</h2>
+    <p>Your child answers one question at a time. No answers are shown. When they finish, hand it back and press <b>Parent: show the report</b>.</p>
+  </div>
+  <div class="step">
+    <h2><span class="num">7</span>Read the report</h2>
+    <p>You get the score, the book's own sentences with page numbers for every miss, and what to revise.</p>
+    <p>Look at <b>Please check these answers</b> first: the app is unsure about those marks and you decide. Some say <b>Might be right</b> with a reason (for example, the same word family as the book's word). That is only a hint: nothing is marked right until you press <b>Accept</b>.</p>
+    <p>Accept can also <b>remember</b> the word for that fact. It is then accepted in later quizzes for every child on this computer. See or remove remembered words under <b>Progress, Answer key</b>.</p>
+  </div>
+  <div class="step">
+    <h2><span class="num">8</span>Practise, then retest later</h2>
+    <p><b>Practise the missed facts</b> asks about each miss again. Press <b>Save to progress</b> to keep the result under a learner code (no name needed).</p>
+    <p>Retest after <b>2 or more days</b> (Progress button). A retest the same day is only a quick check and does not count as progress.</p>
+    <p><b>Progress, Due for revision</b> lists missed facts with a date: asked again after 2, 4, 8, 16, then 32 days as your child gets them right. <b>Start due retest</b> asks only those. A retest asks a <b>different question about the same fact</b> where it can, and says when it is the same question again (weaker evidence).</p>
+  </div>
+  <div class="step wide box">
+    <h2>What the report can and cannot tell you</h2>
+    <ul>
+      <li>It shows which facts your child could recall from the notes. It does <b>not</b> show understanding or "mastery", and a lucky guess can look right.</li>
+      <li>Fewer than 3 questions on a topic is too little to judge. Use 10 or more questions where you can.</li>
+      <li>Two or three right answers do not show a fact is learned. The schedule is a simple reminder, not a prediction.</li>
+      <li>"Recognised with support" means the right answer was chosen from options or with a hint. It is not the same as remembering it unaided.</li>
+    </ul>
+  </div>
+  <div class="step wide">
+    <h2>Privacy</h2>
+    <p>Version 3 keeps its own saved progress, separate from version 2.1, and has no online helper: the optional AI helper is off and only a pretend test version exists. Notes and photos are not sent anywhere. Saved results (date, topics, scores, learner code) sit on this computer, outside OneDrive. Names and typed answers are never saved. Remembered words hold the book's word, not your child's answers. To delete anything: <b>Progress</b> button, then <b>Delete</b> (or <b>Clear the answer key</b>, or <b>Delete all saved data</b>).</p>
+  </div>
+</div>
+<p class="foot">Stuck? Open the app, press <b>What is real in this prototype?</b> at the bottom, or see PROJECT-HANDOVER.md. This is a pilot version: please note anything that confused you.</p>
+</body>
+</html>
